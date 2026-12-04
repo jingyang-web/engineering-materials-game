@@ -4,9 +4,10 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  return {
-    plugins: [react(), tailwindcss()],
-    resolve: {
+ return {
+  base: '/engineering-materials-game/',
+  plugins: [react(), tailwindcss()],
+  resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
       },
