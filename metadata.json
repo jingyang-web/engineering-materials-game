@@ -1,0 +1,6 @@
+{
+  "name": "表情操控大师",
+  "description": "一款利用摄像头捕捉面部表情控制动作的创意 H5 跑酷游戏。笑脸铺路，愤怒攻击，惊讶跳跃！",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
